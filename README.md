@@ -8,7 +8,7 @@ Changes to `main` must go through a pull request with at least one approving rev
 - **FAIL: <reason>**: `main` has no branch protection, does not require an approval, or the API call failed. Exits 1.
 ## How it runs
 A GitHub Action (`.github/workflows/check.yml`) runs the check on every push and on manual trigger. The log line is the evidence.
-Example run: [Branch protection check](https://github.com/kathydelgesso-png/evidence-collector/actions/runs/46786653518)
+Example run: [Branch protection check](https://github.com/kathydelgesso/evidence-collector/actions/runs/46786653518)
 It first logged `FAIL: main has no branch protection`, then `PASS: main requires a PR with 1 approving review(s)` after protection was turned on.
 ## Run it yourself
 1. Create a fine-grained token for this repo with Administration set to Read-only.

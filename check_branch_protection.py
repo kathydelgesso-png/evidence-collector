@@ -1,5 +1,5 @@
 import json, os, sys, urllib.request, urllib.error
-REPO = os.environ.get("REPO", "kathydelgesso-png/evidence-collector")
+REPO = os.environ.get("REPO", "kathydelgesso/evidence-collector")
 BRANCH = os.environ.get("BRANCH", "main")
 token = os.environ.get("GH_ADMIN_TOKEN")
 if not token:
